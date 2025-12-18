@@ -1,0 +1,4 @@
+configured_endpoints: 1
+openapi_spec_url: https://storage.googleapis.com/stainless-sdk-openapi-specs/mj-org%2Fopenai-chatcompletions-dc9298c1350c480f6a7fe27bb12ec831e6b804885d9ddf37643092db525cd404.yml
+openapi_spec_hash: e55d31dd932704673c969ec725b6b574
+config_hash: aeba2d6f87ba33084aec87346e5633c5
